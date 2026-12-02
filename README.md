@@ -6,9 +6,9 @@ A new Flutter project.
 
 ## App Screenshots
 
-| Screen 1 | Screen 2 | Screen 3 | Screen 4 | Screen 5 | Screen 6 |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| ![Screen 1](Image/Screenshot_1795308747.png) | ![Screen 2](Image/Screenshot_1795312056.png) | ![Screen 3](Image/Screenshot_1796176458.png) | ![Screen 4](Image/Screenshot_1796176462.png) | ![Screen 5](Image/Screenshot_1796176466.png) | ![Screen 6](Image/Screenshot_1796176470.png) |
+| Screen 1 | Screen 2 | Screen 3 | Screen 4 | Screen 5 | Screen 6 | Screen 7 | Screen 8 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ![Screen 1](Image/Screenshot_1795308747.png) | ![Screen 2](Image/Screenshot_1795312056.png) | ![Screen 3](Image/Screenshot_1796176458.png) | ![Screen 4](Image/Screenshot_1796176462.png) | ![Screen 5](Image/Screenshot_1796176466.png) | ![Screen 6](Image/Screenshot_1796184978.png) | ![Screen 7](Image/Screenshot_1796184992.png) | ![Screen 8](Image/Screenshot_1796176470.png) |
 
 This project is a starting point for a Flutter application.
 

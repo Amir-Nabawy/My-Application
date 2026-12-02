@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/account.dart';
 import 'package:flutter_application_3/explore_screen.dart';
+import 'package:flutter_application_3/favorurite.dart';
 import 'package:flutter_application_3/home_Screen.dart';
 import 'package:flutter_application_3/login_screen.dart';
 
@@ -17,7 +18,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
      HomeScreen() ,
      ExploreScreen(),
      Loginscreen(),
-      HomeScreen(),
+    Favorurite(),
       Account(),
   ] ;
   @override

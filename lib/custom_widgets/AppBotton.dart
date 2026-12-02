@@ -18,7 +18,7 @@ class AppBotton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.symmetric(vertical: 24.5),
+      padding: EdgeInsets.symmetric( vertical: 24.5),
       width: double.infinity,
       decoration: BoxDecoration(
         color: color,
