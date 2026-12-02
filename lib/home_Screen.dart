@@ -1,6 +1,8 @@
+// ignore: file_names
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter_application_3/custom_widgets.dart';
+import 'package:flutter_application_3/custom_widgets/BannerCard.dart';
+import 'package:flutter_application_3/custom_widgets/ComestSearchBar.dart';
+import 'package:flutter_application_3/custom_widgets/ProductCard.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -35,28 +37,7 @@ class HomeScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 20),
 
-                TextFormField(
-                  cursorColor: Colors.blueGrey,
-                  decoration: InputDecoration(
-                    fillColor: Color(0xffF2F3F2),
-                    filled: true,
-                    enabledBorder: OutlineInputBorder(
-                      borderSide: BorderSide.none,
-                      borderRadius: BorderRadius.circular(15),
-                    ),
-                    focusedBorder: OutlineInputBorder(
-                      borderSide: BorderSide.none,
-                      borderRadius: BorderRadius.circular(15),
-                    ),
-                    prefixIcon: Icon(Icons.search, color: Color(0xff181B19)),
-                    hintText: "Search Store",
-                    hintStyle: TextStyle(
-                      fontSize: 14,
-                      fontWeight: FontWeight(600),
-                      color: Color(0xff7C7C7C),
-                    ),
-                  ),
-                ),
+                ComestSearchBar(),
                 SizedBox(height: 30),
 
                 Row(
@@ -90,7 +71,7 @@ class HomeScreen extends StatelessWidget {
                     itemCount: 3,
                     itemBuilder: ((context, index) => ProductCard(
                       image: index == 0
-                          ? "assets/92f1ea7dcce3b5d06cd1b1418f9b9413 3.png"
+                          ? "assets/banana.png"
                           : "assets/pngfuel_1.png",
                       nameText: index == 0 ? "Organic Bananas " : "Red Apple",
                       text: index == 0 ? "7pcs, Priceg" : "1kg, Priceg",

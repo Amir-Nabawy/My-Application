@@ -1,6 +1,5 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_application_3/custom_widgets.dart';
+import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
 import 'package:flutter_application_3/home_Screen.dart';
 
 class Loginscreen extends StatelessWidget {

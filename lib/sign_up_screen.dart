@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_3/custom_widgets.dart';
+import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
+
+
 
 class SignUpScreen extends StatelessWidget {
   const SignUpScreen({super.key});
