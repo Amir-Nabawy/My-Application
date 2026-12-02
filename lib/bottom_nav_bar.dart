@@ -4,6 +4,7 @@ import 'package:flutter_application_3/explore_screen.dart';
 import 'package:flutter_application_3/favorurite.dart';
 import 'package:flutter_application_3/home_Screen.dart';
 import 'package:flutter_application_3/login_screen.dart';
+import 'package:flutter_application_3/my_cart.dart';
 
 class BottomNavBar extends StatefulWidget {
   const BottomNavBar({super.key});
@@ -17,7 +18,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
   List<Widget> screen =[
      HomeScreen() ,
      ExploreScreen(),
-     Loginscreen(),
+     MyCart(),
     Favorurite(),
       Account(),
   ] ;
