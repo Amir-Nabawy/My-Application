@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_3/bottom_nav_bar.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
 import 'package:flutter_application_3/custom_widgets/Option2.dart';
 import 'package:flutter_application_3/custom_widgets/screen_widgets/Order_Error.dart';
