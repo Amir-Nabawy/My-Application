@@ -1,4 +1,4 @@
-
+// ignore: file_names
 import 'package:flutter/material.dart';
 
 class ProductCard extends StatelessWidget {
@@ -7,10 +7,12 @@ class ProductCard extends StatelessWidget {
     required this.image,
     required this.nameText,
     required this.text,
+    required this.price,
   });
   final String image;
   final String nameText;
   final String text;
+  final String price;
 
   @override
   Widget build(BuildContext context) {
@@ -27,20 +29,26 @@ class ProductCard extends StatelessWidget {
         children: [
           SizedBox(height: 19.4),
           Center(child: Image.asset(image, width: 110, height: 62)),
-          SizedBox(height: 30),
+          // SizedBox(height: 30),
+          Spacer(),
           Text(
             nameText,
-            style: TextStyle(color: Color(0xff181725), fontSize: 16),
+            style: TextStyle(
+              color: Color(0xff181725),
+              fontSize: 16,
+              fontWeight: FontWeight(600),
+            ),
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
           ),
-          SizedBox(height: 5),
+
           Text(text, style: TextStyle(color: Color(0xff7C7C7C), fontSize: 14)),
           SizedBox(height: 36),
-
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(
-                "\$4.99",
+                price,
                 style: TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight(600),

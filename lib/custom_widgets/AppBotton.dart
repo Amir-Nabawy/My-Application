@@ -1,24 +1,24 @@
-
 import 'package:flutter/material.dart';
 
 class AppBotton extends StatelessWidget {
-  const AppBotton(
-    {
+  const AppBotton({
     super.key,
     required this.text,
     required this.color,
-    required this.textcollor,required this.fontWeight,required this.fontSize
+    required this.textcollor,
+    required this.fontWeight,
+    required this.fontSize,
   });
   final String text;
   final Color color;
   final Color textcollor;
   final FontWeight fontWeight;
   final double fontSize;
-  
+
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.symmetric( vertical: 24.5),
+      padding: EdgeInsets.symmetric(vertical: 24.5),
       width: double.infinity,
       decoration: BoxDecoration(
         color: color,
@@ -28,7 +28,7 @@ class AppBotton extends StatelessWidget {
         child: Text(
           text,
           style: TextStyle(
-            fontSize: fontSize ,
+            fontSize: fontSize,
             fontWeight: fontWeight,
             color: textcollor,
           ),
@@ -37,4 +37,3 @@ class AppBotton extends StatelessWidget {
     );
   }
 }
-

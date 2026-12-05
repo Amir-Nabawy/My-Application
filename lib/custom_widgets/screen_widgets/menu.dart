@@ -1,0 +1,16 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_application_3/custom_widgets/screen_widgets/Screen.dart';
+
+class Menu extends StatelessWidget {
+  const Menu({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 25.1),
+        child: Screen(),
+      ),
+    );
+  }
+}

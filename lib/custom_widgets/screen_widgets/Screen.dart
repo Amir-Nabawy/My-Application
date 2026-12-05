@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_3/beverages.dart';
 import 'package:flutter_application_3/custom_widgets/Snakmenu.dart';
+import 'package:flutter_application_3/search_egg.dart';
 
 class Screen extends StatelessWidget {
   const new({super.key});
@@ -47,18 +49,42 @@ class Screen extends StatelessWidget {
         SizedBox(height: 15),
         Row(
           children: [
-            Snakmenu(
-              color: Color(0xFFF3DFA2),
-              onColor: Color(0xFFFFF9E3),
-              image: "assets/eggs.png",
-              text: "Dairy & Eggs",
+            InkWell(
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) {
+                      return ScreenEgg();
+                    },
+                  ),
+                );
+              },
+              child: Snakmenu(
+                color: Color(0xFFF3DFA2),
+                onColor: Color(0xFFFFF9E3),
+                image: "assets/eggs.png",
+                text: "Dairy & Eggs",
+              ),
             ),
             SizedBox(width: 15),
-            Snakmenu(
-              color: Color(0xFFB8DDF2),
-              onColor: Color(0xFFEBF5FB),
-              image: "assets/pepsi.png",
-              text: "Beverages",
+            InkWell(
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) {
+                      return Beverages();
+                    },
+                  ),
+                );
+              },
+              child: Snakmenu(
+                color: Color(0xFFB8DDF2),
+                onColor: Color(0xFFEBF5FB),
+                image: "assets/pepsi.png",
+                text: "Beverages",
+              ),
             ),
           ],
         ),
