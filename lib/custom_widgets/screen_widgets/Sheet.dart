@@ -1,7 +1,10 @@
+// ignore_for_file: file_names
+
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/OrderAccepted.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
 import 'package:flutter_application_3/custom_widgets/OptionRow.dart';
+import 'package:flutter_application_3/custom_widgets/option_row2.dart';
 
 class Sheet extends StatelessWidget {
   const Sheet({super.key});
@@ -43,28 +46,8 @@ class Sheet extends StatelessWidget {
                   OptionRow(text: "Delivery", endText: "Select Method"),
 
                   Divider(),
-                  Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 10),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            "Pament",
-                            style: TextStyle(
-                              fontSize: 18,
-                              fontWeight: FontWeight(600),
-                              color: Color(0xff7C7C7C),
-                            ),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                          ),
-                        ),
-                        Image.asset("assets/card.png"),
-                        SizedBox(width: 15),
-                        Icon(Icons.arrow_forward_ios),
-                      ],
-                    ),
-                  ),
+
+                  OptionRow2(text: "Pament", image: "assets/card.png", color: Color(0xff7C7C7C),),
                   Divider(),
 
                   OptionRow(text: "Promo Code", endText: "Pick discount"),

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/custom_widgets/Option.dart';
+import 'package:flutter_application_3/login_screen.dart';
 
 class Account extends StatelessWidget {
   const Account({super.key});
@@ -90,28 +91,36 @@ class Account extends StatelessWidget {
 
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 24.58),
-              child: Container(
-                padding: EdgeInsets.symmetric(vertical: 24.5),
-                width: double.infinity,
-                decoration: BoxDecoration(
-                  color: Color(0xffF2F3F2),
-                  borderRadius: BorderRadius.circular(19),
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 25.17),
-                  child: Row(
-                    children: [
-                      Icon(Icons.logout_outlined, color: Color(0xff53B175)),
-                      SizedBox(width: 95),
-                      Text(
-                        "Log Out",
-                        style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight(600),
-                          color: Color(0xff53B175),
+              child: InkWell(
+                onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => Loginscreen()),
+                  );
+                },
+                child: Container(
+                  padding: EdgeInsets.symmetric(vertical: 24.5),
+                  width: double.infinity,
+                  decoration: BoxDecoration(
+                    color: Color(0xffF2F3F2),
+                    borderRadius: BorderRadius.circular(19),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 25.17),
+                    child: Row(
+                      children: [
+                        Icon(Icons.logout_outlined, color: Color(0xff53B175)),
+                        SizedBox(width: 95),
+                        Text(
+                          "Log Out",
+                          style: TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight(600),
+                            color: Color(0xff53B175),
+                          ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),

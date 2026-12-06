@@ -19,16 +19,18 @@ class OrderAccepted extends StatelessWidget {
               Center(child: Image.asset("assets/Check.png")),
               SizedBox(height: 80),
               Text(
-                "Your Order has been\n         accepted",
+                "Your Order has been\naccepted",
                 style: TextStyle(fontSize: 28, fontWeight: FontWeight(600)),
+                textAlign: TextAlign.center,
               ),
               SizedBox(height: 20),
               Text(
-                " Your items has been placcd and is on\n         it’s way to being processed",
+                " Your items has been placcd and is on\nit’s way to being processed",
                 style: TextStyle(
                   fontWeight: FontWeight(600),
                   color: Color(0xff7C7C7C),
                 ),
+                textAlign: TextAlign.center,
               ),
               SizedBox(height: 60),
               IconButton(

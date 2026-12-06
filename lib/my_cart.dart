@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
-import 'package:flutter_application_3/custom_widgets/OptionRow.dart';
-import 'package:flutter_application_3/OrderAccepted.dart';
 import 'package:flutter_application_3/custom_widgets/screen_widgets/Sheet.dart';
 import 'package:flutter_application_3/custom_widgets/car_card.dart';
 import 'package:flutter_application_3/custom_widgets/data_myCar.dart';

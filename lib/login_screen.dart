@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_3/bottom_nav_bar.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
-import 'package:flutter_application_3/home_Screen.dart';
+import 'package:flutter_application_3/sign_up_screen.dart';
 
 class Loginscreen extends StatelessWidget {
   const Loginscreen({super.key});
@@ -85,7 +86,7 @@ class Loginscreen extends StatelessWidget {
                       context,
                       MaterialPageRoute(
                         builder: (context) {
-                          return HomeScreen();
+                          return BottomNavBar();
                         },
                       ),
                     );
@@ -110,12 +111,22 @@ class Loginscreen extends StatelessWidget {
                         color: Color(0xff181725),
                       ),
                     ),
-                    Text(
-                      "Singup",
-                      style: TextStyle(
-                        fontSize: 14,
-                        fontWeight: FontWeight(600),
-                        color: Color(0xff53B175),
+                    InkWell(
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => SignUpScreen(),
+                          ),
+                        );
+                      },
+                      child: Text(
+                        "Singup",
+                        style: TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight(600),
+                          color: Color(0xff53B175),
+                        ),
                       ),
                     ),
                   ],

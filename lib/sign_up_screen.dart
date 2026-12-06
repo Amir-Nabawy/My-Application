@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_3/bottom_nav_bar.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
-
-
+import 'package:flutter_application_3/login_screen.dart';
 
 class SignUpScreen extends StatelessWidget {
   const SignUpScreen({super.key});
@@ -139,12 +139,21 @@ class SignUpScreen extends StatelessWidget {
                   ],
                 ),
                 SizedBox(height: 30),
-                AppBotton(
-                  text: "Sing Up",
-                  color: Color(0xff53B175),
-                  textcollor: Color(0xffFFF9FF),
-                  fontSize: 18,
-                  fontWeight: FontWeight(600),
+                InkWell(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => BottomNavBar()),
+                    );
+                  },
+
+                  child: AppBotton(
+                    text: "Sing Up",
+                    color: Color(0xff53B175),
+                    textcollor: Color(0xffFFF9FF),
+                    fontSize: 18,
+                    fontWeight: FontWeight(600),
+                  ),
                 ),
                 SizedBox(height: 30),
                 Row(
@@ -158,12 +167,22 @@ class SignUpScreen extends StatelessWidget {
                         color: Color(0xff030303),
                       ),
                     ),
-                    Text(
-                      "Singup",
-                      style: TextStyle(
-                        fontSize: 14,
-                        fontWeight: FontWeight(600),
-                        color: Color(0xff53B175),
+                    InkWell(
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => Loginscreen(),
+                          ),
+                        );
+                      },
+                      child: Text(
+                        "Singup",
+                        style: TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight(600),
+                          color: Color(0xff53B175),
+                        ),
                       ),
                     ),
                   ],
