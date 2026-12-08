@@ -9,9 +9,8 @@ class Cartitem extends StatefulWidget {
   State<Cartitem> createState() => _CartitemState();
 }
 
-int count = 0;
-
 class _CartitemState extends State<Cartitem> {
+  int count = 1;
   @override
   Widget build(BuildContext context) {
     return Padding(
