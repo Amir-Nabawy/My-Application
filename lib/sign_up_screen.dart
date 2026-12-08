@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/bottom_nav_bar.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
-import 'package:flutter_application_3/login_screen.dart';
 
 class SignUpScreen extends StatelessWidget {
   const SignUpScreen({super.key});
@@ -141,9 +140,9 @@ class SignUpScreen extends StatelessWidget {
                 SizedBox(height: 30),
                 InkWell(
                   onTap: () {
-                    Navigator.push(
+                    Navigator.pushAndRemoveUntil(
                       context,
-                      MaterialPageRoute(builder: (context) => BottomNavBar()),
+                      MaterialPageRoute(builder: (context) => BottomNavBar()),(e) => false
                     );
                   },
 
@@ -169,12 +168,7 @@ class SignUpScreen extends StatelessWidget {
                     ),
                     InkWell(
                       onTap: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) => Loginscreen(),
-                          ),
-                        );
+                        Navigator.pop(context);
                       },
                       child: Text(
                         "Singup",

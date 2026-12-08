@@ -13,17 +13,14 @@ class Filters extends StatelessWidget {
         child: Column(
           children: [
             Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: 10.0,
-                vertical: 8,
-              ),
+              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
               child: Row(
                 children: [
-                  IconButton(
-                    onPressed: () {
+                  InkWell(
+                    onTap: () {
                       Navigator.pop(context);
                     },
-                    icon: Icon(
+                    child: Icon(
                       Icons.close,
                       size: 27,
                       fontWeight: FontWeight(600),

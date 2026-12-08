@@ -93,9 +93,10 @@ class Account extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 24.58),
               child: InkWell(
                 onTap: () {
-                  Navigator.push(
+                  Navigator.pushAndRemoveUntil(
                     context,
                     MaterialPageRoute(builder: (context) => Loginscreen()),
+                    (e) => false,
                   );
                 },
                 child: Container(

@@ -19,7 +19,7 @@ class _SplashScreenState extends State<SplashScreen> {
 
   void nextScreen() {
     Future.delayed(Duration(seconds: 3), () {
-      Navigator.push(
+      Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (context) => WelcomScreen()),
       );

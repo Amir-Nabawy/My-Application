@@ -40,11 +40,11 @@ class ScreenEgg extends StatelessWidget {
                             fontWeight: FontWeight(600),
                             color: Color(0xff181B19),
                           ),
-                          suffixIcon: IconButton(
-                            onPressed: () {
+                          suffixIcon: InkWell(
+                            onTap: () {
                               Navigator.pop(context);
                             },
-                            icon: Icon(
+                            child: Icon(
                               Icons.cancel,
                               color: Color.fromARGB(255, 153, 150, 150),
                             ),

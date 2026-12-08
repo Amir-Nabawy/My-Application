@@ -40,7 +40,7 @@ class WelcomScreen extends StatelessWidget {
               SizedBox(height: 40),
               InkWell(
                 onTap: () {
-                  Navigator.push(
+                  Navigator.pushReplacement(
                     context,
                     MaterialPageRoute(builder: (context) => Loginscreen()),
                   );

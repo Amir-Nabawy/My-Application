@@ -47,13 +47,14 @@ class OrderAccepted extends StatelessWidget {
               ),
               InkWell(
                 onTap: () {
-                  Navigator.push(
+                  Navigator.pushAndRemoveUntil(
                     context,
                     MaterialPageRoute(
                       builder: (context) {
                         return BottomNavBar();
                       },
                     ),
+                    (e) => false,
                   );
                 },
                 child: AppBotton(

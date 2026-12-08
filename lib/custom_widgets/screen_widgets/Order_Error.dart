@@ -1,3 +1,5 @@
+// ignore_for_file: file_names
+
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/bottom_nav_bar.dart';
 import 'package:flutter_application_3/custom_widgets/AppBotton.dart';
@@ -22,11 +24,11 @@ class OrderError extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                IconButton(
-                  onPressed: () {
+                InkWell(
+                  onTap: () {
                     Navigator.pop(context);
                   },
-                  icon: Icon(
+                  child: Icon(
                     Icons.close,
                     size: 30,
                     color: Colors.black,
@@ -54,11 +56,11 @@ class OrderError extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: 50),
-                IconButton(
-                  onPressed: () {
+                InkWell(
+                  onTap: () {
                     Navigator.pop(context);
                   },
-                  icon: AppBotton(
+                  child: AppBotton(
                     text: "Please Try Again",
                     color: Color(0xff53B175),
                     textcollor: Color(0xffFFF9FF),
@@ -68,13 +70,14 @@ class OrderError extends StatelessWidget {
                 ),
                 InkWell(
                   onTap: () {
-                    Navigator.push(
+                    Navigator.pushAndRemoveUntil(
                       context,
                       MaterialPageRoute(
                         builder: (context) {
                           return BottomNavBar();
                         },
                       ),
+                      (e) => false,
                     );
                   },
 

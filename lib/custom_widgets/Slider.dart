@@ -2,37 +2,66 @@
 
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
-class Sleder extends StatelessWidget {
-  const new({super.key});
+class Sleder extends StatefulWidget {
+  const Sleder({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return CarouselSlider(
-      options: CarouselOptions(
-        height: 125,
-        autoPlay: true,
-        autoPlayAnimationDuration: Duration(seconds: 3),
-        viewportFraction: 1,
-      ),
+  State<Sleder> createState() => _SlederState();
+}
 
-      items: image.map((i) {
-        return Builder(
-          builder: (BuildContext context) {
-            return Container(
-              width: MediaQuery.of(context).size.width,
-              margin: EdgeInsets.symmetric(horizontal: 5.0),
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(15),
-                image: DecorationImage(
-                  image: Image.asset(i).image,
-                  fit: BoxFit.cover,
-                ),
-              ),
+int active = 0;
+
+class _SlederState extends State<Sleder> {
+  @override
+  Widget build(BuildContext context) {
+    return Stack(
+      alignment: Alignment.bottomCenter,
+      children: [
+        CarouselSlider(
+          options: CarouselOptions(
+            height: 125,
+            autoPlay: true,
+            autoPlayAnimationDuration: const Duration(seconds: 3),
+            viewportFraction: 1,
+            onPageChanged: (index, reason) {
+              setState(() {
+                active = index;
+              });
+            },
+          ),
+          items: image.map((i) {
+            return Builder(
+              builder: (BuildContext context) {
+                return Container(
+                  width: MediaQuery.of(context).size.width,
+                  margin: const EdgeInsets.symmetric(horizontal: 5.0),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(15),
+                    image: DecorationImage(
+                      image: Image.asset(i).image,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                );
+              },
             );
-          },
-        );
-      }).toList(),
+          }).toList(),
+        ),
+        Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: AnimatedSmoothIndicator(
+            activeIndex: active,
+            count: image.length,
+            effect: ExpandingDotsEffect(
+              activeDotColor: Color(0xff53B175),
+              dotHeight: 7,
+              dotWidth: 7,
+            ),
+          ),
+        ),
+      ],
     );
   }
 }

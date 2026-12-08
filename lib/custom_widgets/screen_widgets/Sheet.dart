@@ -23,12 +23,12 @@ class Sheet extends StatelessWidget {
               ),
               Spacer(),
 
-              IconButton(
-                onPressed: () {
+              InkWell(
+                onTap: () {
                   Navigator.pop(context);
                 },
 
-                icon: Icon(Icons.close, size: 30, fontWeight: FontWeight(600)),
+                child: Icon(Icons.close, size: 30, fontWeight: FontWeight(600)),
               ),
             ],
           ),
@@ -47,7 +47,11 @@ class Sheet extends StatelessWidget {
 
                   Divider(),
 
-                  OptionRow2(text: "Pament", image: "assets/card.png", color: Color(0xff7C7C7C),),
+                  OptionRow2(
+                    text: "Pament",
+                    image: "assets/card.png",
+                    color: Color(0xff7C7C7C),
+                  ),
                   Divider(),
 
                   OptionRow(text: "Promo Code", endText: "Pick discount"),
